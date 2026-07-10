@@ -1,0 +1,41 @@
+<svg viewBox="0 0 720 640" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, system-ui, sans-serif">
+  <defs>
+    <linearGradient id="scene" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#5b4a2f"/>
+      <stop offset="0.45" stop-color="#7a6438"/>
+      <stop offset="0.75" stop-color="#3f4d63"/>
+      <stop offset="1" stop-color="#2b3446"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="640" rx="16" fill="#0e1621"/>
+  <rect x="0" y="0" width="720" height="56" rx="16" fill="#17212b"/>
+  <rect x="0" y="28" width="720" height="28" fill="#17212b"/>
+  <circle cx="36" cy="28" r="16" fill="#6c5ce7"/>
+  <text x="36" y="33" text-anchor="middle" fill="#fff" font-size="14">📜</text>
+  <text x="64" y="24" fill="#e7e9ee" font-size="14" font-weight="600">Ролевая Таверна · группа партии</text>
+  <text x="64" y="42" fill="#7d8390" font-size="11">рисование по запросу: бросок d20</text>
+
+  <!-- просьба игрока -->
+  <rect x="380" y="76" width="312" height="64" rx="12" fill="#2b5278"/>
+  <text x="396" y="99" fill="#9ec9ff" font-size="12" font-weight="600">Борис</text>
+  <text x="396" y="118" fill="#e7e9ee" font-size="13">@letopisec_bot нарисуй, как Тарен</text>
+  <text x="396" y="134" fill="#e7e9ee" font-size="13">держит мост против гоблинов!</text>
+  <rect x="380" y="146" width="46" height="22" rx="11" fill="#17212b"/>
+  <text x="403" y="161" text-anchor="middle" fill="#e7e9ee" font-size="11">👀 1</text>
+
+  <!-- картинка от бота -->
+  <rect x="28" y="186" width="400" height="330" rx="12" fill="#182533"/>
+  <rect x="40" y="200" width="376" height="240" rx="8" fill="url(#scene)"/>
+  <text x="228" y="308" text-anchor="middle" fill="#f0e6d2" font-size="15" font-style="italic" opacity="0.9">акварельная сцена</text>
+  <text x="228" y="330" text-anchor="middle" fill="#f0e6d2" font-size="12" font-style="italic" opacity="0.75">(gpt-image + референсы портретов,</text>
+  <text x="228" y="348" text-anchor="middle" fill="#f0e6d2" font-size="12" font-style="italic" opacity="0.75">герои узнаваемы, без выдуманной массовки)</text>
+  <text x="44" y="466" fill="#c7ccd6" font-size="12">Кости легли на 17 - и марево сложилось в образ:</text>
+  <text x="44" y="484" fill="#c7ccd6" font-size="12">Тарен на старом мосту, один против визжащей тьмы.</text>
+  <text x="398" y="504" fill="#7d8390" font-size="10">21:47</text>
+
+  <!-- отказ при провале броска -->
+  <rect x="28" y="536" width="470" height="80" rx="12" fill="#182533"/>
+  <text x="44" y="560" fill="#8e7cff" font-size="12" font-weight="600">Летописец Корвин · в другой раз, при провале броска</text>
+  <text x="44" y="582" fill="#e7e9ee" font-size="13">Кости легли на 7, и холст остался пуст. Судьба скупа</text>
+  <text x="44" y="600" fill="#e7e9ee" font-size="13">нынче на видения - попытайте её в иной раз…</text>
+</svg>

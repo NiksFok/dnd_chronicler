@@ -1,0 +1,6 @@
+[Unit]
+Description=Chronicler watchdog (health check + restart)
+
+[Service]
+Type=oneshot
+ExecStart=%h/dnd_chronicler/watchdog.sh

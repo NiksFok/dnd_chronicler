@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "gamemaster": {
+      "command": "uv",
+      "args": ["run", "--directory", "gamemaster-mcp", "gamemaster-mcp"],
+      "env": {
+        "GAMEMASTER_STORAGE_DIR": "../dnd_data"
+      }
+    }
+  }
+}

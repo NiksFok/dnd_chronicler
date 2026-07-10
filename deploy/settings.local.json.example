@@ -1,0 +1,19 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__gamemaster",
+      "Read",
+      "Write",
+      "Edit",
+      "Grep",
+      "Glob",
+      "Bash(uv run --directory web python image.py:*)",
+      "Bash(uv run --directory web python voice.py:*)",
+      "Bash(uv run --directory web python tg.py:*)"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "gamemaster"
+  ],
+  "enableAllProjectMcpServers": true
+}

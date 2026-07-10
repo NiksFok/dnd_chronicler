@@ -1,0 +1,18 @@
+[Unit]
+Description=Chronicler transcription worker (Deepgram queue)
+After=network-online.target
+Wants=network-online.target
+StartLimitIntervalSec=0
+
+[Service]
+Type=simple
+WorkingDirectory=%h/dnd_chronicler/web
+Environment=CHRONICLER_HOME=%h/dnd_chronicler
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+EnvironmentFile=-%h/dnd_chronicler/web/.env
+ExecStart=%h/.local/bin/uv run --directory %h/dnd_chronicler/web python worker.py
+Restart=always
+RestartSec=10
+
+[Install]
+WantedBy=default.target

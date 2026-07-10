@@ -1,0 +1,30 @@
+<svg viewBox="0 0 720 620" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, system-ui, sans-serif">
+  <rect width="720" height="620" rx="16" fill="#15171c"/>
+  <text x="40" y="52" fill="#e7e9ee" font-size="22" font-weight="700">📜 Летописец - загрузка сессии</text>
+  <text x="40" y="80" fill="#9aa0ad" font-size="13">Залей записи с диктофона. Можно выбрать сразу несколько файлов одной сессии -</text>
+  <text x="40" y="98" fill="#9aa0ad" font-size="13">транскрибация и разбор автоматически.</text>
+
+  <text x="40" y="140" fill="#c7ccd6" font-size="14" font-weight="600">Кампания</text>
+  <rect x="40" y="152" width="640" height="48" rx="12" fill="#1d2027" stroke="#2c3038"/>
+  <text x="58" y="182" fill="#e7e9ee" font-size="14">Хроники Броста</text>
+  <text x="656" y="182" fill="#7d8390" font-size="14">▾</text>
+
+  <text x="40" y="232" fill="#c7ccd6" font-size="14" font-weight="600">Номер сессии</text>
+  <rect x="40" y="244" width="640" height="48" rx="12" fill="#1d2027" stroke="#2c3038"/>
+  <text x="58" y="274" fill="#e7e9ee" font-size="14">7</text>
+
+  <text x="40" y="324" fill="#c7ccd6" font-size="14" font-weight="600">Кто реально был на сессии (необязательно)</text>
+  <rect x="40" y="336" width="640" height="48" rx="12" fill="#1d2027" stroke="#2c3038"/>
+  <text x="58" y="366" fill="#7d8390" font-size="14">напр.: Аня, Борис, Вика; без Глеба</text>
+
+  <rect x="40" y="404" width="640" height="70" rx="14" fill="#1a1d24" stroke="#4a4f5c" stroke-width="2" stroke-dasharray="7 5"/>
+  <text x="360" y="434" text-anchor="middle" fill="#b9bfca" font-size="15" font-weight="600">📎 Выбрать файлы</text>
+  <text x="360" y="456" text-anchor="middle" fill="#8b91a0" font-size="12">session-07-part1.mp3 - 612 МБ · session-07-part2.mp3 - 548 МБ</text>
+
+  <rect x="40" y="494" width="640" height="52" rx="14" fill="#6c5ce7"/>
+  <text x="360" y="526" text-anchor="middle" fill="#ffffff" font-size="16" font-weight="600">Загрузить и разобрать</text>
+
+  <rect x="40" y="562" width="640" height="14" rx="7" fill="#262a33"/>
+  <rect x="40" y="562" width="430" height="14" rx="7" fill="#8e7cff"/>
+  <text x="40" y="600" fill="#9aa0ad" font-size="12">Транскрибирую файл 1/2… Статус и саммари придут в Telegram.</text>
+</svg>

@@ -1,0 +1,69 @@
+# Реестр кампаний — слой учёта Летописца.
+# Машиночитаемый источник правды. Читают: веб-морда (dropdown выбора кампании),
+# Летописец (резолв активной кампании перед разбором).
+#
+# Поля кампании:
+#   slug                — короткий идентификатор для путей (латиница, без пробелов): vault/campaigns/<slug>/
+#   display_name        — человекочитаемое имя
+#   gamemaster_campaign — имя кампании в gamemaster MCP (JOIN-ключ; load_campaign(<это имя>) перед разбором)
+#   type                — campaign | oneshot
+#   universe            — сеттинг/вселенная
+#   group               — состав (коллеги | друзья | ...)
+#   status              — active | paused | finished
+#   roster.players[]    — {player: "имя игрока", character: "имя персонажа"}  ← подсказка для атрибуции ролей
+#                          опц. поле player_telegram_id — Telegram user_id игрока (для будущих per-игрок прав)
+#   roster.gm           — имя гейммастера
+#   roster.gm_telegram_id — Telegram user_id ГМа. Не-null + добавление id в access.json allowFrom →
+#                          включает «Режим мастера» (SKILL.md §11): приватный DM, правки канона текст/голос
+#                          («предложить и подтвердить»), GM-приватные заметки (vault/.../dm/), рисование партии без броска
+#   telegram_chat_id    — id группового чата партии (для рассказчика/напоминаний/озвучки; null если нет)
+#   next_session_date   — дата следующей сессии YYYY-MM-DD (для напоминаний; null если нет)
+#   media               — настройки медиа-рекапов (опц.):
+#                           voice      — озвучивать рекапы; по умолчанию true
+#                           images     — генерировать картинки-сцены; по умолчанию false
+#                           max_images — лимит картинок на рекап; по умолчанию 7
+#                           draw_on_demand — рисование по просьбе из группы (skill §10):
+#                             enabled   — включено ли (по умолчанию false)
+#                             dice / modifier / threshold — для НЕпривилегированных игроков: бросок dice + modifier,
+#                                                рисуем если строго > threshold (по умолчанию 1d20 + 0 > 15)
+#                             threshold_fallback — строгий порог в режиме лимита (см. web/image.py, флаг
+#                                                .codex_fallback.flag): бережём платный API, напр. 18
+#
+# Глобальное (вне campaigns):
+#   owner_telegram_id   — Telegram user_id владельца (тебя). Летописец слушается его ВСЕГДА (рисование без
+#                         броска), и ему же шлёт в ЛС техническую отбивку при сбоях генерации/отправки.
+#                         Узнать свой id: напиши боту @userinfobot.
+#
+# Пример (закомментирован — заполни реальной кампанией или попроси Летописца «добавь кампанию …»):
+#
+# campaigns:
+#   - slug: brost
+#     display_name: "Хроники Броста"
+#     gamemaster_campaign: "Хроники Броста"
+#     type: campaign
+#     universe: "D&D 5e"
+#     group: "друзья"
+#     status: active
+#     roster:
+#       players:
+#         - player: "Аня"
+#           character: "Дарион Тихий Шёпот"
+#       gm: "Борис"
+#       gm_telegram_id: null
+#     telegram_chat_id: null
+#     next_session_date: null
+#     media:
+#       voice: true
+#       images: false
+#       max_images: 7
+#       draw_on_demand:
+#         enabled: false
+#         dice: "1d20"
+#         modifier: 0
+#         threshold: 15
+#         threshold_fallback: 18
+
+# Глобальный владелец — впиши свой Telegram user_id (числом).
+owner_telegram_id: null
+
+campaigns: []

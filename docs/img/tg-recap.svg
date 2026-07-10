@@ -1,0 +1,43 @@
+<svg viewBox="0 0 720 560" xmlns="http://www.w3.org/2000/svg" font-family="Segoe UI, system-ui, sans-serif">
+  <rect width="720" height="560" rx="16" fill="#0e1621"/>
+  <!-- шапка чата -->
+  <rect x="0" y="0" width="720" height="56" rx="16" fill="#17212b"/>
+  <rect x="0" y="28" width="720" height="28" fill="#17212b"/>
+  <circle cx="36" cy="28" r="16" fill="#6c5ce7"/>
+  <text x="36" y="33" text-anchor="middle" fill="#fff" font-size="14">📜</text>
+  <text x="64" y="24" fill="#e7e9ee" font-size="14" font-weight="600">Ролевая Таверна · группа партии</text>
+  <text x="64" y="42" fill="#7d8390" font-size="11">Летописец Корвин и 6 участников</text>
+
+  <!-- сообщение игрока -->
+  <rect x="420" y="76" width="272" height="64" rx="12" fill="#2b5278"/>
+  <text x="436" y="99" fill="#9ec9ff" font-size="12" font-weight="600">Аня</text>
+  <text x="436" y="118" fill="#e7e9ee" font-size="13">@letopisec_bot что было в</text>
+  <text x="436" y="134" fill="#e7e9ee" font-size="13">прошлый раз? 🙏</text>
+  <!-- реакция -->
+  <rect x="420" y="146" width="46" height="22" rx="11" fill="#17212b"/>
+  <text x="443" y="161" text-anchor="middle" fill="#e7e9ee" font-size="11">👀 1</text>
+
+  <!-- ответ бота -->
+  <rect x="28" y="186" width="470" height="296" rx="12" fill="#182533"/>
+  <text x="44" y="210" fill="#8e7cff" font-size="12" font-weight="600">Летописец Корвин</text>
+  <text x="44" y="236" fill="#e7e9ee" font-size="13">Слушайте же, что хранит летопись о минувшей</text>
+  <text x="44" y="254" fill="#e7e9ee" font-size="13">ночи. Во дни оны, когда туман лёг на Западный</text>
+  <text x="44" y="272" fill="#e7e9ee" font-size="13">тракт, сталь ваша пела у стен аванпоста - и орда,</text>
+  <text x="44" y="290" fill="#e7e9ee" font-size="13">что шла из руин, легла во прах у ржавых ворот.</text>
+  <text x="44" y="316" fill="#e7e9ee" font-size="13">А из-под корней мёртвого древа добыли вы</text>
+  <text x="44" y="334" fill="#e7e9ee" font-size="13">свиток, чьи письмена ещё прошепчут своё…</text>
+  <text x="44" y="368" fill="#c7ccd6" font-size="13">🧩 Квесты: след похищений ведёт в порт.</text>
+  <text x="44" y="390" fill="#c7ccd6" font-size="13">✨ Новое: смотритель маяка Олаф.</text>
+  <text x="44" y="412" fill="#c7ccd6" font-size="13">🔮 На след. раз: кто зажёг маяк в новолуние?</text>
+  <text x="44" y="446" fill="#7d8390" font-size="12" font-style="italic">О тайнах, что партии не открыты, летопись</text>
+  <text x="44" y="464" fill="#7d8390" font-size="12" font-style="italic">пока хранит молчание.</text>
+  <text x="466" y="470" fill="#7d8390" font-size="10">21:42</text>
+
+  <!-- голосовое -->
+  <rect x="28" y="498" width="330" height="46" rx="12" fill="#182533"/>
+  <circle cx="56" cy="521" r="15" fill="#6c5ce7"/>
+  <text x="56" y="526" text-anchor="middle" fill="#fff" font-size="12">▶</text>
+  <rect x="80" y="516" width="180" height="10" rx="5" fill="#2c3a4a"/>
+  <rect x="80" y="516" width="70" height="10" rx="5" fill="#8e7cff"/>
+  <text x="270" y="527" fill="#9aa0ad" font-size="11">3:12 · рекап</text>
+</svg>

@@ -1,0 +1,16 @@
+[Unit]
+Description=DnD Chronicler - Telegram durable inbound bridge (tg_bridge.py)
+After=chronicler.service
+
+[Service]
+Type=simple
+Environment=TG_BRIDGE_HOME=%h/dnd_chronicler
+Environment=TMUX_SESSION=chronicler
+Environment=PATH=%h/.local/bin:/usr/local/bin:/usr/bin:/bin
+WorkingDirectory=%h/dnd_chronicler
+ExecStart=%h/.local/bin/uv run --directory %h/dnd_chronicler/web python tg_bridge.py
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

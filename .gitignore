@@ -1,0 +1,50 @@
+# === Секреты (НИКОГДА не коммитить) ===
+.env
+*.env
+**/.env
+!**/.env.example
+auth.json
+**/auth.json
+channels/
+**/channels/
+*.key
+*.pem
+id_*
+*secret*
+*token*.txt
+
+# === Виртуальные окружения / зависимости ===
+.venv/
+**/.venv/
+venv/
+node_modules/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# === Рантайм / транзиентное ===
+jobs/
+uploads/
+inbox/
+tg/
+web/media/
+media/
+*.log
+
+# === Данные ВАШИХ кампаний (личное — не публикуйте случайно) ===
+# Если ведёте свой форк приватно и хотите версионировать кампании — уберите эти строки.
+dnd_data/campaigns/
+dnd_data/events/
+vault/campaigns/
+
+# === Локальные бэкапы / служебное ===
+.DS_Store
+Thumbs.db
+
+# === Локальные настройки харнесса (машинно-зависимое) ===
+.claude/settings.local.json
+.claude/projects/
+
+# рантайм-флаг режима лимита подписки (ставит web/image.py)
+web/.codex_fallback.flag
